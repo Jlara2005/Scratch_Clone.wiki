@@ -13,7 +13,7 @@ This scratch clone is designed to help other better understand javascript and py
 
 # progress
 - [x] Home page (minimal is done)
-- [ ] Game page
+- [x] Game page (minimal is done)
 - [ ] about page
 - [ ] notes page
 - [ ] accounts page

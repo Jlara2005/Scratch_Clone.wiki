@@ -1,0 +1,1 @@
+Sadly the scratch clone project is not in the state where we can add in tips or notes for working on the project  

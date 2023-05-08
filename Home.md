@@ -17,8 +17,8 @@ Start by installing the node modules, the start your express server using node a
 # progress
 - [x] Home page (minimal is done)
 - [x] Game page (minimal is done)
-- [ ] about page
-- [ ] notes page
+- [x] about page
+- [x] notes page
 - [ ] accounts page
 - [ ] work environment page 
 - [ ] elevator music (opitonal)

@@ -1,6 +1,6 @@
 Welcome to the Scratch_Clone wiki!
 
-# purposed
+# Our purpose
 This scratch clone is designed to help other better understand javascript and python in a fun environment. 
 
 # Features

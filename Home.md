@@ -3,6 +3,9 @@ Welcome to the Scratch_Clone wiki!
 # Our purpose
 This scratch clone is designed to help other better understand javascript and python in a fun environment. 
 
+# How to operate scratch Clone
+Start by installing the node modules, the start your express server using node app.js in the command terminal
+
 # Features
 - [ ] Blocks code 
 - [ ] friendly user interface
